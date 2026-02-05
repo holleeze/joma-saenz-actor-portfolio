@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joma Saenz | Actor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Texture Overlay -->
+  <div class="texture-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__union">SAG-AFTRA · AEA</div>
+    
+    <div class="nav__menu">
+      <a href="index.html" class="nav__link nav__link--active">Home</a>
+      
+      <!-- Work Dropdown -->
+      <div class="nav__dropdown">
+        <button class="nav__dropdown-btn">
+          Work
+          <svg class="nav__dropdown-icon" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="nav__dropdown-menu">
+          <div class="nav__dropdown-menu-inner">
+            <a href="the-flip-side.html" class="nav__dropdown-item">The Flip Side</a>
+            <a href="commercials.html" class="nav__dropdown-item">Commercials</a>
+            <a href="music-video.html" class="nav__dropdown-item">Music Video</a>
+          </div>
+        </div>
+      </div>
+      
+      <a href="contact.html" class="nav__link">Contact</a>
+    </div>
+    
+    <a href="https://app.castingnetworks.com/talent/public-profile/3d2ddc68-f711-11eb-afbd-dbfafb8ec8f5" target="_blank" rel="noopener noreferrer" class="nav__casting-btn">L.A. Casting</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <main class="hero">
+    <!-- Left - Name & Info -->
+    <div class="hero__content">
+      <div class="hero__decoration"></div>
+      
+      <p class="hero__label">Actor</p>
+      
+      <h1 class="hero__name hero__name--first">Joma</h1>
+      <h1 class="hero__name hero__name--last">Saenz</h1>
+      
+      <p class="hero__tagline">
+        Theatre · Film · Television<br>
+        Commercial · Voice-Over
+      </p>
+      
+      <!-- Selected Work List -->
+      <div class="work-list">
+        <p class="work-list__label">Selected Work</p>
+        
+        <a href="the-flip-side.html" class="work-list__item">
+          <div class="work-list__item-info">
+            <span class="work-list__item-title">The Flip Side</span>
+            <span class="work-list__item-type">Film</span>
+          </div>
+          <span class="work-list__item-year">2024</span>
+        </a>
+        
+        <div class="work-list__item">
+          <div class="work-list__item-info">
+            <span class="work-list__item-title">A Streetcar Named Desire</span>
+            <span class="work-list__item-type">Theatre</span>
+          </div>
+          <span class="work-list__item-year">2023</span>
+        </div>
+        
+        <div class="work-list__item">
+          <div class="work-list__item-info">
+            <span class="work-list__item-title">Slaughter City</span>
+            <span class="work-list__item-type">Theatre</span>
+          </div>
+          <span class="work-list__item-year">2022</span>
+        </div>
+        
+        <a href="commercials.html" class="work-list__item">
+          <div class="work-list__item-info">
+            <span class="work-list__item-title">Commercial Reel</span>
+            <span class="work-list__item-type">Commercial</span>
+          </div>
+          <span class="work-list__item-year">2024</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Right - Flippable Headshot -->
+    <div class="hero__headshot">
+      <div class="headshot-flipper">
+        <div class="headshot-flipper__inner">
+          <!-- Front - Headshot 1 -->
+          <div class="headshot-flipper__front">
+            <img src="images/headshotone.webp" alt="Joma Saenz Headshot" class="headshot-flipper__img">
+           </div>
+          <!-- Back - Headshot 2 -->
+          <div class="headshot-flipper__back">
+           <img src="images/headshottwo.webp" alt="Joma Saenz Headshot" class="headshot-flipper__img">
+           </div>
+        </div>
+        
+        <!-- Indicators -->
+        <div class="headshot-flipper__indicators">
+          <div class="headshot-flipper__indicator headshot-flipper__indicator--active"></div>
+          <div class="headshot-flipper__indicator"></div>
+        </div>
+        
+        <!-- Flip hint -->
+        <span class="headshot-flipper__hint">Click to flip</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- Gallery Section -->
+  <section class="gallery">
+    <div class="gallery__header">
+      <div class="gallery__header-left">
+        <p class="gallery__label">Gallery</p>
+        <div class="gallery__line"></div>
+      </div>
+      <p class="gallery__hint">Scroll →</p>
+    </div>
+    
+    <div class="gallery__scroll">
+      <div class="gallery__container">
+        <div class="gallery__item gallery__item--wide">
+          <img src="images/FireEMT.webp">Photo 1</img>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">Fire EMT</p>
+            <p class="gallery__item-role">Production Still</p>
+          </div>
+        </div>
+        
+        <div class="gallery__item gallery__item--landscape gallery__item--green">
+           <img src="images/StreetcarPoker.webp">Photo 2</img>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">Streetcar Poker Scene</p>
+            <p class="gallery__item-role">Steve - Boston Court</p>
+          </div>
+        </div>
+        
+        <div class="gallery__item">
+           <img src="images/slaughtercity.webp">Photo 3</img>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">Slaughter City</p>
+            <p class="gallery__item-role">Theatre Production</p>
+          </div>
+        </div>
+        
+        <div class="gallery__item gallery__item--wide gallery__item--landscape gallery__item--green">
+          <span class="gallery__item-placeholder">Photo 4</span>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">On Set</p>
+            <p class="gallery__item-role">Behind the Scenes</p>
+          </div>
+        </div>
+        
+        <div class="gallery__item">
+          <span class="gallery__item-placeholder">Photo 5</span>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">Character Work</p>
+            <p class="gallery__item-role">Various Roles</p>
+          </div>
+        </div>
+        
+        <div class="gallery__item gallery__item--landscape gallery__item--green">
+          <span class="gallery__item-placeholder">Photo 6</span>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">Stage Performance</p>
+            <p class="gallery__item-role">Live Theatre</p>
+          </div>
+        </div>
+        
+        <div class="gallery__item gallery__item--wide">
+          <span class="gallery__item-placeholder">Photo 7</span>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">Headshot B</p>
+            <p class="gallery__item-role">Commercial Look</p>
+          </div>
+        </div>
+        
+        <div class="gallery__item gallery__item--green">
+          <span class="gallery__item-placeholder">Photo 8</span>
+          <div class="gallery__item-overlay">
+            <p class="gallery__item-title">Dramatic</p>
+            <p class="gallery__item-role">Theatrical</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__content">
+      <div class="footer__brand">
+        <h3>Joma Saenz</h3>
+        <p>Los Angeles based actor working in theatre, film, television, commercial, and voice-over.</p>
+        <div class="footer__badges">
+          <span class="footer__badge">SAG-AFTRA</span>
+          <span class="footer__badge">AEA</span>
+        </div>
+      </div>
+      
+      <div class="footer__links">
+        <div class="footer__links-col">
+          <h4>Work</h4>
+          <ul>
+            <li><a href="the-flip-side.html">The Flip Side</a></li>
+            <li><a href="commercials.html">Commercials</a></li>
+            <li><a href="music-video.html">Music Video</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer__links-col">
+          <h4>Links</h4>
+          <ul>
+            <li><a href="https://app.castingnetworks.com/talent/public-profile/3d2ddc68-f711-11eb-afbd-dbfafb8ec8f5" target="_blank">L.A. Casting</a></li>
+            <li><a href="#">IMDb</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer__cta">
+        <p>For bookings & inquiries</p>
+        <a href="contact.html" class="footer__cta-btn">Get in Touch</a>
+      </div>
+    </div>
+    
+    <div class="footer__bottom">
+      <p>© 2024 Joma Saenz. All rights reserved.</p>
+      <p>Los Angeles, California</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
